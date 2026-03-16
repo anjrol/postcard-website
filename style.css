@@ -1,0 +1,86 @@
+body{
+margin:0;
+font-family:Arial;
+background:white;
+}
+
+nav{
+display:flex;
+justify-content:space-between;
+padding:20px 40px;
+border-bottom:1px solid #eee;
+}
+
+.logo{
+font-size:24px;
+font-weight:bold;
+}
+
+.menu{
+display:flex;
+gap:25px;
+}
+
+.menu a{
+text-decoration:none;
+color:black;
+font-size:14px;
+}
+
+.hero{
+height:80vh;
+background:url("https://picsum.photos/1200/700") center/cover;
+display:flex;
+align-items:center;
+justify-content:center;
+color:white;
+text-align:center;
+}
+
+.hero h1{
+font-size:50px;
+}
+
+.hero button{
+padding:12px 25px;
+border:none;
+background:white;
+cursor:pointer;
+}
+
+.products{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:40px;
+padding:60px;
+}
+
+.product img{
+width:100%;
+}
+
+footer{
+text-align:center;
+padding:30px;
+border-top:1px solid #eee;
+}
+.product{
+transition:0.3s;
+}
+
+.product:hover{
+transform:scale(1.05);
+}
+
+button{
+background:black;
+color:white;
+border:none;
+padding:10px 20px;
+cursor:pointer;
+margin-top:10px;
+}
+
+button:hover{
+background:#ff4d6d;
+}

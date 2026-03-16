@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>The Last Store</title>
+
+<style>
+
+body{
+margin:0;
+font-family:Arial;
+background:white;
+}
+
+/* NAVBAR */
+
+nav{
+display:flex;
+justify-content:space-between;
+padding:20px 40px;
+border-bottom:1px solid #eee;
+}
+
+.logo{
+font-size:24px;
+font-weight:bold;
+}
+
+.menu{
+display:flex;
+gap:25px;
+}
+
+.menu a{
+text-decoration:none;
+color:black;
+font-size:14px;
+}
+
+/* HERO SECTION */
+
+.hero{
+height:80vh;
+background:url("https://picsum.photos/1200/700") center/cover;
+display:flex;
+align-items:center;
+justify-content:center;
+color:white;
+text-align:center;
+}
+
+.hero h1{
+font-size:50px;
+}
+
+.hero button{
+padding:12px 25px;
+border:none;
+background:white;
+cursor:pointer;
+}
+
+/* PRODUCT GRID */
+
+.products{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:40px;
+padding:60px;
+}
+
+.product img{
+width:100%;
+}
+
+.product h3{
+margin:10px 0 5px;
+}
+
+/* FOOTER */
+
+footer{
+text-align:center;
+padding:30px;
+border-top:1px solid #eee;
+}
+
+</style>
+
+</head>
+<link rel="stylesheet" href="css/style.css">
+<body>
+
+<nav>
+
+<div class="logo">THE LAST STORE</div>
+
+<div class="menu">
+<a href="#">Postcards</a>
+<a href="#">Collections</a>
+<a href="#">About</a>
+<a href="#">Cart</a>
+</div>
+
+</nav>
+
+<section class="hero">
+
+<div>
+
+<h1>Postcards That Inspire</h1>
+
+<button>Shop Now</button>
+
+</div>
+
+</section>
+
+<section class="products">
+
+<div class="product">
+<img src="https://picsum.photos/400/500?1">
+<h3>Dream Big</h3>
+<p>₹49</p>
+<button>Add to Cart</button>
+</div>
+
+<div class="product">
+<img src="https://picsum.photos/400/500?2">
+<h3>Never Give Up</h3>
+<p>₹49</p>
+<button>Add to Cart</button>
+</div>
+
+<div class="product">
+<img src="https://picsum.photos/400/500?3">
+<h3>Mountain Sunrise</h3>
+<p>₹59</p>
+<button>Add to Cart</button>
+</div>
+
+<div class="product">
+<img src="https://picsum.photos/400/500?4">
+<h3>Believe in Yourself</h3>
+<p>₹49</p>
+<button>Add to Cart</button>
+</div>
+
+<div class="product">
+<img src="https://picsum.photos/400/500?5">
+<h3>Peaceful Mind</h3>
+<p>₹59</p>
+<button>Add to Cart</button>
+</div>
+
+<div class="product">
+<img src="https://picsum.photos/400/500?6">
+<h3>Stay Strong</h3>
+<p>₹49</p>
+<button>Add to Cart</button>
+</div>
+
+</section>
+
+<footer>
+
+<p>© 2026 The Last Store</p>
+
+</footer>
+
+</body>
+
+</html>
